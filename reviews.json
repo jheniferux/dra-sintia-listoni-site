@@ -1,0 +1,36 @@
+{
+  "rating": 5.0,
+  "count": 7,
+  "reviews": [
+    {
+      "rating": 5,
+      "text": "Ótimo atendimento!\nAlém de ser excelente profissional, o atendimento é super humanizado com a avaliação da criança com muita atenção e carinho. As explicações foram bem completas sobre o uso da medicação, eu me senti tranquila e amparada! Sem falar que meu filho adora a Tia Sintia que está sempre sorrindo e é muito querida!",
+      "author": "Daniela Roberta Pain caldas",
+      "when": "há 2 anos"
+    },
+    {
+      "rating": 5,
+      "text": "Dra Sintia é uma ótima profissional.Meus meninos não tiveram mais crises após tratamento prescrito por ela. Ela é nota 10, excelente.....muito querida e atenciosa.",
+      "author": "Eliane Stolarski",
+      "when": "há 2 anos"
+    },
+    {
+      "rating": 5,
+      "text": "Excelente atendimento!!\nMuita competência e transparência\nem todos atendimentos. Atenciosa,dedicada,carinhosa.\nÓtima profissional.\nSão oito anos atendendo a julinha com muito amor e carinho.Adoramos ❤️😍",
+      "author": "cris Vaz",
+      "when": "há 2 anos"
+    },
+    {
+      "rating": 5,
+      "text": "Excelente profissional! Atenciosa, dedicada, empática e super querida com os pacientes!",
+      "author": "Gabi",
+      "when": "há 2 anos"
+    },
+    {
+      "rating": 5,
+      "text": "Excelente profissional! Super atenciosa e atendimento maravilhoso!",
+      "author": "Ana Dall'Oglio",
+      "when": "há 2 anos"
+    }
+  ]
+}
